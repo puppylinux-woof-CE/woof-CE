@@ -259,7 +259,7 @@ title pfix=clean   file cleanup (simulate version upgrade)\nPress Enter to go ba
 title plang=<xxxx> Locale -- not normally required as asked after bootup\nPress Enter to go back to main menu
   configfile /boot/grub/menu.lst
 
-title pkeys=<xx>   Keyboard layout\n br-latin1-abnt2 br-latin1-us by cf croat cz de de-latin1 dk dvorak dvorak-l \ndvorak-r es et fi fr gr hu101 hu il it jp106 lt mk nl no pl pt-latin1 ro ru \nse sg sk-qwerty sk-qwertz slovene sv-latin1 uk us wangbe
+title pkeys=<xx>   Keyboard layout\n br-latin1-abnt2 br-latin1-us by cf croat cz de de-latin1 dk dvorak dvorak-l \ndvorak-r es et fi fr gr hu101 hu il it jp106 lt mk nl no pl pt-latin1 ro ru \nse sg sk-qwerty sk-qwertz slovene sv-latin1 trf trq uk us wangbe
   configfile /boot/grub/menu.lst
 
 title Example: acpi=off pkeys=fr pfix=nox,ram\nDESKTOP FAIL: Black-screen/hangs, press reset or hold power-button down 4 secs\nnext bootup will force run of Video Wizard: choose alternate driver/settings.
