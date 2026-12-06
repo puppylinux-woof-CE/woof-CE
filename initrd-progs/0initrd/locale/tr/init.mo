@@ -1,0 +1,37 @@
+# Turkish translation of /init messages, sourced by /sbin/set_plang
+L_WINDOWS_HIBERNATED="HATA: Windows NTFS bölümü hazırda bekletmede, bağlanamıyor"
+L_DONE="tamam"
+L_FAILED="başarısız"
+L_DUMPING_BOOTINIT_LOG="/tmp/bootinit.log dosyasının son satırları gösteriliyor..."
+L_DUMPING_KERNEL_LOG="Çekirdek günlüğünün son satırları gösteriliyor..."
+L_ERROR_IS_TOO_CRITICAL="Hata çok ciddi, konsola geçiliyor..."
+L_PAUSING_60_SECONDS="60 saniye bekleniyor..."
+L_LOADING_FILE="'%s' %s dosyası yükleniyor..." #printf
+L_LOADING_SAVE_ARCHIVE='%s kayıt arşivi yükleniyor [%s]...' #printf
+L_LOADING_PUPSAVE='%s kayıt klasörü yükleniyor [%s]...' #printf
+L_LOADING_PUPSAVE_FILE='%s kayıt dosyası yükleniyor [%s] (%s)...' #printf
+L_UPGRADE_NO="Vazgeçiliyor, kişisel depolama kullanılmayacak, yalnızca RAM'de açılıyor, PUPMODE=5..."
+L_LOADING_FROM_CD="%s klasörü CD/DVD'den yükleniyor..." #printf
+L_RAM_DISK_FULL="RAM disk dolu, kopyalama şurada başarısız oldu: %s" #printf
+L_ADDING_SAVE_LAYER_FAILED="aufs yığınına ekleme başarısız: %s" #printf
+L_WAITING_FOR_DEV='Yavaş depolama aygıtları için %s saniye bekleniyor [%s/%s].' #printf
+L_WAITING_FOR_PART='Bölüm bekleniyor [%s]' #printf
+L_LOADING_KEYBOARD_LAYOUT="'%s' klavye düzeni yükleniyor..." #printf
+L_COPY_MESSAGE="'%s' RAM'e kopyalanıyor..." #printf
+L_LOAD_MESSAGE="ana"
+L_PRE_MESSAGE="Puppy ana sfs dosyası yükleniyor."
+L_ERR_PDRV_INCOMPLETE="%s bilgisi eksik." #printf
+L_ERR_ONEPART_NOT_MOUNTED="%s bağlı değil." #printf
+L_ERR_ONEPART_NOT_OK="%s %s sorunlu." #printf
+L_ERR_ONEPART_MOUNT_SFS_FAILED="%s %s sfs bağlama başarısız." #printf
+L_ERR_AUFS_SFS_FAILED="aufs bağlama başarısız: %s" #printf
+L_ERR_TYPE_PUPSAVE="Kullanılacak kişisel dosyayı seçmek için bir numara yazın:"
+L_DROPPED_TO_INITRD_SHELL="Açılış ortamının (initramfs) komut satırına geçildi. Puppy'yi açmaya devam etmek için 'exec switch' yazın."
+L_SWITCH_ROOT="%s dosya sistemine 'switch_root' yapılıyor..." #printf
+L_FOLDER_MARKED_BAD="%s klasörü bozuk olarak işaretlendi." #printf
+L_0_NONE="0  hiçbiri"
+L_ERROR_FAILED_AUFS_STACK='Boş aufs yığını oluşturulamadı'
+L_ADDING_MODULE="%s modülü ekleniyor" #printf
+L_NO_DISTRO_SPECS="DISTRO_SPECS dosyası bulunamadı, kişisel depolamanın boş olduğu varsayılıyor."
+L_DEBUG_SAVE="Hata ayıklama bilgisini bir bölüme kaydetmek için 'debugsave' yazın"
+L_SFFS_ERROR="HATA: kayıt dosyasının dosya sistemi ext2/3/4 değil"
