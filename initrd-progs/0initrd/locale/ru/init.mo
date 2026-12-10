@@ -1,0 +1,37 @@
+# Russian translation of /init messages, sourced by /sbin/set_plang
+L_WINDOWS_HIBERNATED="ОШИБКА: раздел Windows NTFS в режиме гибернации, монтирование невозможно"
+L_DONE="готово"
+L_FAILED="ошибка"
+L_DUMPING_BOOTINIT_LOG="Последние строки /tmp/bootinit.log..."
+L_DUMPING_KERNEL_LOG="Последние строки журнала ядра..."
+L_ERROR_IS_TOO_CRITICAL="Критическая ошибка, переход в консоль..."
+L_PAUSING_60_SECONDS="Пауза 60 секунд..."
+L_LOADING_FILE="Загрузка «%s» (%s)..." #printf
+L_LOADING_SAVE_ARCHIVE='Загрузка архива сохранения %s [%s]...' #printf
+L_LOADING_PUPSAVE='Загрузка папки сохранения %s [%s]...' #printf
+L_LOADING_PUPSAVE_FILE='Загрузка файла сохранения %s [%s] (%s)...' #printf
+L_UPGRADE_NO="Отмена: личное хранилище не используется, загрузка только в ОЗУ, PUPMODE=5..."
+L_LOADING_FROM_CD="Загрузка папки %s с CD/DVD..." #printf
+L_RAM_DISK_FULL="RAM-диск заполнен, копирование прервано на %s" #printf
+L_ADDING_SAVE_LAYER_FAILED="не удалось добавить %s в стек aufs." #printf
+L_WAITING_FOR_DEV='Ожидание медленных накопителей: %s с [%s/%s].' #printf
+L_WAITING_FOR_PART='Ожидание раздела [%s]' #printf
+L_LOADING_KEYBOARD_LAYOUT="Загрузка раскладки клавиатуры «%s»..." #printf
+L_COPY_MESSAGE="Копирование «%s» в ОЗУ..." #printf
+L_LOAD_MESSAGE="основной"
+L_PRE_MESSAGE="Загрузка основного sfs-файла Puppy."
+L_ERR_PDRV_INCOMPLETE="Сведения о %s неполны." #printf
+L_ERR_ONEPART_NOT_MOUNTED="%s не смонтирован." #printf
+L_ERR_ONEPART_NOT_OK="%s %s: ошибка." #printf
+L_ERR_ONEPART_MOUNT_SFS_FAILED="%s %s: не удалось смонтировать sfs." #printf
+L_ERR_AUFS_SFS_FAILED="Не удалось смонтировать %s в aufs." #printf
+L_ERR_TYPE_PUPSAVE="Введите номер личного файла, который нужно использовать:"
+L_DROPPED_TO_INITRD_SHELL="Выход в оболочку initramfs. Чтобы продолжить загрузку Puppy, введите 'exec switch'."
+L_SWITCH_ROOT="Выполняется 'switch_root' в файловую систему %s..." #printf
+L_FOLDER_MARKED_BAD="Папка %s помечена как повреждённая." #printf
+L_0_NONE="0  нет"
+L_ERROR_FAILED_AUFS_STACK='Не удалось создать пустой стек aufs'
+L_ADDING_MODULE="Добавление модуля %s" #printf
+L_NO_DISTRO_SPECS="Файл DISTRO_SPECS не найден, личное хранилище считается пустым."
+L_DEBUG_SAVE="Чтобы сохранить отладочные сведения на раздел, введите 'debugsave'"
+L_SFFS_ERROR="ОШИБКА: файл сохранения не на ext2/3/4"
