@@ -436,6 +436,9 @@ if [ "$AUFS" != "no" ] ; then
 			else
 				touch /tmp/${aufs_git_dir}_done
 			fi
+			if vercmp "$kernel_version" ge 5.15.200 ; then
+					sed -i 's/file = get_file(vma->vm_file);/prfile = vma->vm_prfile; if (prfile) get_file(prfile); file = get_file(vma->vm_file);/' mm/mmap.c
+			fi
 		fi
 		cd $MWD
 	fi
